@@ -1,0 +1,4 @@
+Server Name: web-server
+OS: Ubuntu
+CPU: 2 vCPU
+RAM: 4GB
